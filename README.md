@@ -16,13 +16,13 @@ This tool perfectly simulates enterprise security software by:
 
 ## Installation
 
-**Option 1: With pretty colors (recommended)**
+**Option 1: With pretty colours (recommended)**
 ```bash
 pip install colorama
 python security_theatre.py
 ```
 
-**Option 2: Without colors (it still works, just less theatrical)**
+**Option 2: Without colours (it still works, just less theatrical)**
 ```bash
 python security_theatre.py
 ```
@@ -64,7 +64,7 @@ Real security is hard work: careful architecture, thoughtful design, ongoing mai
 
 ## License
 
-MIT - Feel free to use this to satirize security theatre at your organization.
+MIT - Feel free to use this to satirise security theatre at your organisation.
 
 ## Author
 
