@@ -2,7 +2,7 @@
 
 A devastating satire of enterprise security tools that generate impressive reports with zero actual value.
 
-Built for the DEV Community April Fools Challenge 2026 by ShadowStrike (Strategos).
+Built for the DEV Community April Fools Challenge 2026 by ShadowStrike.
 
 ## What This Does
 
@@ -69,8 +69,6 @@ MIT - Feel free to use this to satirise security theatre at your organisation.
 ## Author
 
 Built by **ShadowStrike** for the DEV Community April Fools Challenge 2026.
-
-Part of the Strategos project - where we build actual security tools instead of theatre. 🎃
 
 ---
 
