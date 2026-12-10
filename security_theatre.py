@@ -6,7 +6,7 @@ A devastating satire of enterprise security tools that look impressive
 but provide zero actual value.
 
 Built for the DEV Community April Fools Challenge 2026
-Author: ShadowStrike (Strategos)
+Author: ShadowStrike
 """
 
 import time
@@ -234,7 +234,7 @@ def main():
     final_report()
     
     print(f"{Fore.MAGENTA}{Style.BRIGHT}═══════════════════════════════════════════════════════════════")
-    print(f"{Fore.MAGENTA}{Style.BRIGHT}Thank you for choosing Strategos Security Theatre Simulator!")
+    print(f"{Fore.MAGENTA}{Style.BRIGHT}Thank you for choosing Security Theatre Simulator!")
     print(f"{Fore.MAGENTA}{Style.BRIGHT}Remember: Looking secure is almost as good as being secure!")
     print(f"{Fore.MAGENTA}{Style.BRIGHT}═══════════════════════════════════════════════════════════════\n")
     
