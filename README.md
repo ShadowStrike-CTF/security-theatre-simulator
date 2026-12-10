@@ -70,8 +70,6 @@ MIT - Feel free to use this to satirise security theatre at your organisation.
 
 Built by **ShadowStrike** for the DEV Community April Fools Challenge 2026.
 
-Built by ShadowStrike — where we build actual security tools instead of theatre.
-
 ---
 
 **Disclaimer:** This tool provides exactly as much security as it claims to (zero). Do not use for actual security assessments. Do use to make your security-conscious friends laugh.
